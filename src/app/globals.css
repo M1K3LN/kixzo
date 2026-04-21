@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+
+  /* Kixzo Brand System */
+  /* Blue = Data / Baseline / Current State */
+  --color-kixzo-blue-50: #eff6ff;
+  --color-kixzo-blue-100: #dbeafe;
+  --color-kixzo-blue-500: #3b82f6;
+  --color-kixzo-blue-600: #2563eb;
+  --color-kixzo-blue-700: #1d4ed8;
+  --color-kixzo-blue-900: #1e3a5f;
+
+  /* Orange = Kixzo System / Insights / Analysis */
+  --color-kixzo-orange-50: #fff7ed;
+  --color-kixzo-orange-100: #ffedd5;
+  --color-kixzo-orange-500: #f97316;
+  --color-kixzo-orange-600: #ea580c;
+  --color-kixzo-orange-700: #c2410c;
+  --color-kixzo-orange-900: #7c2d12;
+
+  /* Green = Savings / Outcomes / Results */
+  --color-kixzo-green-50: #f0fdf4;
+  --color-kixzo-green-100: #dcfce7;
+  --color-kixzo-green-500: #22c55e;
+  --color-kixzo-green-600: #16a34a;
+  --color-kixzo-green-700: #15803d;
+  --color-kixzo-green-900: #14532d;
+}
+
+@media print {
+  aside { display: none !important; }
+  main { margin-left: 0 !important; }
+  .print\:hidden { display: none !important; }
+  .print\:max-w-none { max-width: none !important; }
+  .print\:space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+  }
+}
